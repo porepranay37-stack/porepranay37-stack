@@ -47,6 +47,24 @@ India
 </div>
 
 
+### Languages & Tools
+
+| Python | SQL | Excel | Power BI | Tableau |
+|:--:|:--:|:--:|:--:|:--:|
+| <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="45"/> | <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" width="45"/> | <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" width="45"/> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="45"/> | <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" width="45"/> |
+
+---
+
+### Frameworks & Libraries
+
+| Pandas | NumPy | Matplotlib | Seaborn |
+|:--:|:--:|:--:|:--:|
+| <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pandas_logo.svg" width="60"/> | <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" width="60"/> | <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" width="60"/> | <img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" width="60"/> |
+
+---
+
+
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=porepranay37-stack&theme=synthwave&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=porepranay37-stack&theme=synthwave&hide_border=false)<br/>
